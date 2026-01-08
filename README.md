@@ -12,4 +12,4 @@ Este é um projeto inicial criado durante meus estudos práticos de desenvolvime
 2. Abra o arquivo `index.html` no seu navegador ou use a extensão **Live Server** do VS Code.
 
 ---
-*Estudante de ADS em busca da primeira oportunidade na área.*
+*Formado em ADS em busca da primeira oportunidade na área.*
